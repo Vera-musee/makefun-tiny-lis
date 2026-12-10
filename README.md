@@ -4,8 +4,6 @@
 
 # Tiny LIS
 
-Shortest Python solution for the longest strictly increasing subsequence length. Standard library only, deterministic.
+Shortest Python LIS solver (strictly increasing, `bisect_left`). Stdlib only, deterministic. `main.py` reads `/input/<id>.in`, writes `/output/<id>.out`.
 
-`main.py` reads the single case file in `/input` and writes the answers to `/output/<id>.out`. For each test case it keeps the smallest possible tail of an increasing subsequence of each length and places each number with binary search (`bisect_left`, so equal numbers never both count).
-
-Verified on the kit's 3 public examples: all match the reference outputs. The 50,000-number example runs in ~63 ms (cap 4000 ms) and gives identical bytes on repeated runs.
+Verified on the kit's 3 public examples (all match); 50,000-number case ~74 ms, identical bytes on repeated runs.
